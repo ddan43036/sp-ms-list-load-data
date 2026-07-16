@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Variables de entorno / credenciales locales
+.env
+.env.*
+*.key
+*.pem
+
+# Editores / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
