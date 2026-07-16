@@ -70,7 +70,7 @@ Además, dentro de `main.py`, cada bloque `if Ms_list_name == "..."` define en c
 
 ```json
 {
-  "lista_nombre": "establecimientos_org"
+  "list_name": "List name to use"
 }
 ```
 
